@@ -182,7 +182,7 @@
     var score = {}, max = {};
     QUESTIONS.forEach(function (item, i) {
       score[item.a] = (score[item.a] || 0) + (answers[i] || 0);
-      max[item.a] = (max[item.a] || 0) + 2;
+      max[item.a] = (max[item.a] || 0) + 4;
     });
     var ranked = Object.keys(score)
       .map(function (k) { return { k: k, r: score[k] / max[k] }; })
