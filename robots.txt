@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://neringagas.github.io/islik-jaunas-ir-sveikas/sitemap.xml
