@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kur dingsta tavo energija? Testas ir produktai | Neringa Gasevičienė</title>
+<meta name="description" content="8 klausimai apie miegą, žarnyną, energiją ir jėgas. Per 2 minutes pamatysi, kas tavo dienoje labiausiai vagia energiją. Natūralūs Yes Global produktai ir pokalbis be spaudimo.">
+<meta name="theme-color" content="#1F0A10">
+<meta property="og:title" content="Kur dingsta tavo energija?">
+<meta property="og:description" content="8 klausimai apie miegą, žarnyną, energiją ir jėgas. Per 2 minutes pamatysi, kas tavo dienoje labiausiai vagia energiją.">
+<meta property="og:image" content="img/u-citata.webp">
+<meta property="og:locale" content="lt_LT">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/stilius.css">
+</head>
+<body>
+<a class="skip" href="#testas">Pereiti prie testo</a>
+
+<header class="nav" id="virsus">
+  <div class="wrap nav__in">
+    <a class="nav__mark" href="#virsus">Neringa Gasevičienė</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="meniu">Meniu</button>
+    <nav class="nav__links" id="meniu" aria-label="Pagrindinis meniu">
+      <a href="#testas">Testas</a>
+      <a href="#produktai">Produktai</a>
+      <a href="#apie">Apie mane</a>
+      <a href="#veikla">Veikla</a>
+      <a href="#kontaktai">Kontaktai</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 1. Pirmas ekranas -->
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="hero__photo" aria-hidden="true"><img src="img/u-citata.webp" alt="" width="1120" height="1400"></div>
+    <div class="wrap hero__in">
+      <h1 id="hero-h" class="hero__h">
+        <span class="ln">Kur dingsta</span>
+        <span class="ln gold">tavo energija?</span>
+      </h1>
+      <p class="hero__lead ln">Aštuoni paprasti klausimai apie miegą, žarnyną, energiją ir jėgas. Per 2 minutes pamatysi, kas tavo dienoje labiausiai vagia energiją ir nuo ko verta pradėti.</p>
+      <div class="hero__act ln">
+        <a class="btn btn--gold" href="#testas">Pradėti testą</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bėganti juosta -->
+  <div class="band" aria-hidden="true"><div class="band__track"><span>Miegas</span><i></i><span>Energija</span><i></i><span>Žarnynas</span><i></i><span>Ramybė</span><i></i><span>Jėgos</span><i></i><span>Imunitetas</span><i></i><span>Gera savijauta</span><i></i><span>Miegas</span><i></i><span>Energija</span><i></i><span>Žarnynas</span><i></i><span>Ramybė</span><i></i><span>Jėgos</span><i></i><span>Imunitetas</span><i></i><span>Gera savijauta</span><i></i></div></div>
+
+  <!-- 2. Testas -->
+  <section class="quiz" id="testas" aria-labelledby="quiz-h">
+    <div class="wrap quiz__in">
+      <div class="quiz__side">
+        <h2 id="quiz-h" class="h2">Energijos testas</h2>
+        <p>Atsakyk taip, kaip yra dabar, ne taip, kaip norėtųsi. Teisingų atsakymų nėra.</p>
+        <div class="quiz__bar" aria-hidden="true"><span id="bar"></span></div>
+        <p class="quiz__count" id="count" aria-live="polite">1 klausimas iš 8</p>
+      </div>
+
+      <div class="quiz__stage" id="stage">
+        <div class="q" id="q">
+          <p class="q__text" id="q-text">Išsimiegi, o ryte vis tiek keliesi pavargusi?</p>
+          <div class="q__opts" id="q-opts" role="group" aria-labelledby="q-text">
+            <button type="button" class="opt" data-v="2">Taip, dažnai</button>
+            <button type="button" class="opt" data-v="1">Kartais</button>
+            <button type="button" class="opt" data-v="0">Beveik ne</button>
+          </div>
+          <button type="button" class="q__back" id="back" hidden>Grįžti atgal</button>
+        </div>
+
+        <div class="res" id="res" hidden tabindex="-1">
+          <h3 class="res__h" id="res-h"></h3>
+          <p class="res__p" id="res-p"></p>
+          <div class="res__prod" id="res-prod"></div>
+          <p class="res__safe">Tai ne diagnozė, o pirmas žingsnis pažiūrėti į savo dieną ir pasirinkti, nuo ko pradėti.</p>
+          <div class="res__act">
+            <button type="button" class="btn btn--wine" id="send">SUDOMINO</button>
+            <button type="button" class="link" id="again">Atlikti testą iš naujo</button>
+          </div>
+          <p class="res__hint" id="hint" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Produktai -->
+  <section class="prod" id="produktai" aria-labelledby="prod-h">
+    <div class="wrap">
+      <div class="prod__head">
+        <div>
+          <h2 id="prod-h" class="h2">Natūrali pagalba iš gamtos</h2>
+          <p>Gamta mums duoda daugiau, nei dažnai pastebime. Šie papildai gimė Malaizijoje, kur atogrąžų miškuose auga Tongkat Ali ir tigro pieno grybas. Juose rasi uogų, žolelių, grybų ir probiotikų jėgą, sudėtą taip, kad tiktų kasdienai: rytui, vakarui ir visai šeimai.</p>
+          <p>Kokybė jaučiama kiekviename pakelyje. Produktai gaminami GMP ir ISO sertifikuotose farmacinės kokybės gamyklose ir turi Halal sertifikatą. Yes Global pasitiki žmonės daugiau nei 50 šalių, o 2026 m. kompanija pelnė Gold Stevie apdovanojimą.</p>
+          <p>Kainos prieinamos kiekvienam: dauguma produktų kainuoja nuo 30 iki 42 €. Gali pirkti vieną kartą, netapusi nare. O jei patiks, visada galėsi užsiregistruoti kompanijoje ir vartoti produktus už savikainą ar net nemokamai, naudotis visomis akcijomis ir privilegijomis.</p>
+        </div>
+        <div class="ring" aria-hidden="true"><div class="ring__spin"><div class="ring__item" style="--i:0"><img src="img/sunrise.webp" alt="" width="1280" height="1280"></div><div class="ring__item" style="--i:1"><img src="img/colon-guard.webp" alt="" width="1280" height="1280"></div><div class="ring__item" style="--i:2"><img src="img/sunset.webp" alt="" width="1280" height="1280"></div><div class="ring__item" style="--i:3"><img src="img/alphamax-v.webp" alt="" width="1280" height="1280"></div><div class="ring__item" style="--i:4"><img src="img/probio-c.webp" alt="" width="1280" height="1280"></div><div class="ring__item" style="--i:5"><img src="img/7-coffee.webp" alt="" width="1280" height="1280"></div><div class="ring__item" style="--i:6"><img src="img/aliprime.webp" alt="" width="1280" height="1280"></div><div class="ring__item" style="--i:7"><img src="img/jflex.webp" alt="" width="1280" height="1280"></div></div></div>
+      </div>
+
+      <h3 class="prod__group">Sveikatos trikampis: rytas ir vakaras</h3>
+      <ul class="grid">
+        <li class="card">
+          <div class="card__img"><img src="img/sunrise.webp" alt="Sunrise pakuotė" width="1280" height="1280" loading="lazy"></div>
+          <p class="card__when">Rytui</p>
+          <h4 class="card__h">Sunrise</h4>
+          <p class="card__tag">„Laikas juda viena kryptimi. SunRise mandagiai su tuo nesutinka.“</p>
+          <p>Energijai, odai, dėmesiui ir atminčiai palaikyti. NMN, spermidinas, obuolių ir vynuogių kamieninės ląstelės, mėlynės ir granatai.</p>
+          <p class="card__price">Kaina nuo 30 iki 42 €</p>
+          <a class="link" href="https://yesglobal.net/lt/products/sunrise" target="_blank" rel="noopener">Daugiau kompanijos svetainėje</a>
+        </li>
+        <li class="card">
+          <div class="card__img"><img src="img/colon-guard.webp" alt="ColonGuard pakuotė" width="1280" height="1280" loading="lazy"></div>
+          <p class="card__when">Vakarui</p>
+          <h4 class="card__h">ColonGuard</h4>
+          <p class="card__tag">„Tavo žarnynas metų metus tylėdamas viską skaičiavo.“</p>
+          <p>Skaidulos švelniam žarnyno valymui, AB-Kefir probiotikai mikrobiomai ir margainis kepenims palaikyti.</p>
+          <p class="card__price">Kaina nuo 30 iki 42 €</p>
+          <a class="link" href="https://yesglobal.net/lt/products/colon-guard" target="_blank" rel="noopener">Daugiau kompanijos svetainėje</a>
+        </li>
+        <li class="card">
+          <div class="card__img"><img src="img/sunset.webp" alt="Sunset pakuotė" width="1280" height="1280" loading="lazy"></div>
+          <p class="card__when">Vakarui</p>
+          <h4 class="card__h">Sunset</h4>
+          <p class="card__tag">„Tu užsidirbai pilną nakties miegą.“</p>
+          <p>Ramesniam protui ir lengvesniam užmigimui. Šafranas Affron, valerijonas, ramunėlės, levandos, magnis ir L-teaninas.</p>
+          <p class="card__price">Kaina nuo 30 iki 42 €</p>
+          <a class="link" href="https://yesglobal.net/lt/products/sunset" target="_blank" rel="noopener">Daugiau kompanijos svetainėje</a>
+        </li>
+      </ul>
+
+      <h3 class="prod__group">Moterims ir vyrams</h3>
+      <ul class="grid">
+        <li class="card">
+          <div class="card__img"><img src="img/alphamax-v.webp" alt="AlphaMax V+ pakuotė" width="1280" height="1280" loading="lazy"></div>
+          <p class="card__when">Moterims</p>
+          <h4 class="card__h">AlphaMax V<span class="pl">+</span></h4>
+          <p class="card__tag">„Pusiausvyra, komfortas, spindesys: laikas juos susigrąžinti.“</p>
+          <p>Moters hormonų pusiausvyrai, savijautai per menopauzę, intymiai florai, širdžiai ir kaulams palaikyti. Spanguolės, ginkmedis, NMN ir Pycnogenol.</p>
+          <p class="card__price">Kaina nuo 30 iki 42 €</p>
+          <a class="link" href="https://yesglobal.net/lt/products/alphamax-v" target="_blank" rel="noopener">Daugiau kompanijos svetainėje</a>
+        </li>
+        <li class="card">
+          <div class="card__img"><img src="img/aliprime.webp" alt="AliPrime pakuotė" width="1280" height="1280" loading="lazy"></div>
+          <p class="card__when">Vyrams</p>
+          <h4 class="card__h">AliPrime</h4>
+          <p class="card__tag">„Laikas pateikė sąskaitą. AliPrime padeda ją užginčyti.“</p>
+          <p>Vyrų energijai, ištvermei ir aiškiam protui, padeda palaikyti testosterono balansą. Tongkat Ali iš Malaizijos atogrąžų miškų, maka ir ženšenis.</p>
+          <p class="card__price">Kaina nuo 32 iki 44 €</p>
+          <a class="link" href="https://yesglobal.net/lt/products/aliprime" target="_blank" rel="noopener">Daugiau kompanijos svetainėje</a>
+        </li>
+        <li class="card">
+          <div class="card__img"><img src="img/alphamax-m.webp" alt="AlphaMax M+ pakuotė" width="1280" height="1280" loading="lazy"></div>
+          <p class="card__when">Vyrams</p>
+          <h4 class="card__h">AlphaMax M<span class="pl">+</span></h4>
+          <p class="card__tag">„Geriausia tavo versija niekur nedingo.“</p>
+          <p>Vyrų gyvybingumui, kraujotakai ir libido palaikyti. Vartojamas po liežuviu. Liboost, tongkat ali, maka ir ženšenis.</p>
+          <p class="card__price">Kaina nuo 17,50 iki 35 €</p>
+          <a class="link" href="https://yesglobal.net/lt/products/alphamax-m" target="_blank" rel="noopener">Daugiau kompanijos svetainėje</a>
+        </li>
+      </ul>
+
+      <h3 class="prod__group">Kasdienai visai šeimai</h3>
+      <ul class="grid">
+        <li class="card">
+          <div class="card__img"><img src="img/jflex.webp" alt="J'Flex pakuotė" width="1280" height="1280" loading="lazy"></div>
+          <p class="card__when">Sąnariams</p>
+          <h4 class="card__h">J'Flex</h4>
+          <p>Sąnarių komfortui, lankstumui ir judrumui, greitesniam raumenų atsistatymui po krūvio. Kiaušinio lukšto membrana, gliukozaminas, MSM, ciberžolė ir bosvelija.</p>
+          <p class="card__price">Kaina nuo 34 iki 46 €</p>
+          <a class="link" href="https://yesglobal.net/lt/products/jflex" target="_blank" rel="noopener">Daugiau kompanijos svetainėje</a>
+        </li>
+        <li class="card">
+          <div class="card__img"><img src="img/probio-c.webp" alt="ProBio C+ pakuotė" width="1280" height="1280" loading="lazy"></div>
+          <p class="card__when">Imunitetui</p>
+          <h4 class="card__h">ProBio C<span class="pl">+</span></h4>
+          <p>Imunitetui ir žarnynui palaikyti visai šeimai. 15 probiotikų kamienų, vitaminas C, cinkas ir ciberžolė.</p>
+          <p class="card__price">Kaina nuo 20,50 iki 35 €</p>
+          <a class="link" href="https://yesglobal.net/lt/products/probio-c" target="_blank" rel="noopener">Daugiau kompanijos svetainėje</a>
+        </li>
+        <li class="card">
+          <div class="card__img"><img src="img/probio-d.webp" alt="ProBio D dantų pasta" width="1280" height="1280" loading="lazy"></div>
+          <p class="card__when">Burnai</p>
+          <h4 class="card__h">ProBio D</h4>
+          <p>Probiotinė dantų pasta be SLS, parabenų ir dirbtinių saldiklių. Emaliui, jautriems dantims, dantenoms ir gaiviam kvapui.</p>
+          <p class="card__price">Kaina nuo 7,50 iki 15 €</p>
+          <a class="link" href="https://yesglobal.net/lt/products/probio-d" target="_blank" rel="noopener">Daugiau kompanijos svetainėje</a>
+        </li>
+        <li class="card">
+          <div class="card__img"><img src="img/7-coffee.webp" alt="Kavos su 7 grybais pakuotė" width="1280" height="1280" loading="lazy"></div>
+          <p class="card__when">Rytui</p>
+          <h4 class="card__h">Kava su 7 grybais</h4>
+          <p>Sveikesnė alternatyva įprastai juodai kavai. Septyni grybai viename puodelyje: energija be staigaus nuosmukio, susikaupimui ir imunitetui. Be cukraus.</p>
+          <p class="card__price">Kaina nuo 13 iki 25 €</p>
+          <a class="link" href="https://yesglobal.net/lt/products/7-coffee" target="_blank" rel="noopener">Daugiau kompanijos svetainėje</a>
+        </li>
+        <li class="card">
+          <div class="card__img"><img src="img/7-tea.webp" alt="7 Arbata su pienu pakuotė" width="1280" height="1280" loading="lazy"></div>
+          <p class="card__when">Vidurdieniui</p>
+          <h4 class="card__h">7 Arbata su pienu</h4>
+          <p>Ramybė puodelyje. Juodoji arbata su septyniais grybais ramybei ir aiškiam protui dienos viduryje. Be cukraus.</p>
+          <p class="card__price">Kaina nuo 13 iki 25 €</p>
+          <a class="link" href="https://yesglobal.net/lt/products/7-tea" target="_blank" rel="noopener">Daugiau kompanijos svetainėje</a>
+        </li>
+      </ul>
+      <p class="prod__note">Produktai yra maisto papildai ir nepakeičia subalansuotos mitybos.</p>
+    </div>
+  </section>
+
+  <!-- 4. Apie mane -->
+  <section class="about" id="apie" aria-labelledby="about-h">
+    <div class="wrap about__in">
+      <div class="about__text">
+        <h2 id="about-h" class="h2">Esu Neringa. Ilgai ieškojau atsakymų kitur</h2>
+        <p>Dirbau vadybininke, buhalterijoje ir apskaitoje. Gyvenau kaip daugelis: nuo algos iki algos ir pagal „reikia“.</p>
+        <p>Po dukros gimimo, sulaukusi 36 metų, pirmą kartą rimtai savęs paklausiau: kas aš esu, ko noriu ir ar gyvenu taip, kaip noriu?</p>
+        <p>Tada nusprendžiau prisiimti atsakomybę už savo gyvenimą ir išėjau iš samdomo darbo komforto zonos. Tuo metu jau kūriau savo papildomą veiklą, o su Yes Global ji tapo pagrindine. Ši kompanija auga kartu su manimi. Anksčiau atsakymų ieškojau kituose žmonėse, aplinkybėse, sistemoje. Šiandien žinau, kad didžiausi pokyčiai prasideda nuo manęs pačios.</p>
+        <dl class="facts">
+          <div><dt>Yes Global</dt><dd>nuo 2024 m. vasario</dd></div>
+          <div><dt>Rangas</dt><dd>Emerald</dd></div>
+          <div><dt>Komanda</dt><dd>beveik <span class="count" data-to="1000">1 000</span> žmonių</dd></div>
+          <div><dt>Šiandien</dt><dd>šalia šeimos tai mano pagrindinė veikla</dd></div>
+        </dl>
+      </div>
+      <div class="about__side">
+        <img class="about__photo" src="img/neringa.webp" alt="Neringa Gasevičienė kavinėje prie puodelio kavos" width="1122" height="1402" loading="lazy">
+        <blockquote class="quote">„Mano gyvenimas priklauso nuo manęs.“</blockquote>
+        <h3 class="about__h3">Kaip dirbu: pirmiausia žmogus, tik tada sprendimas</h3>
+        <ol class="steps">
+          <li>Išklausau ir suprantu tavo situaciją.</li>
+          <li>Išsiaiškinu, ko tu ieškai.</li>
+          <li>Padedu pamatyti galimus sprendimus.</li>
+          <li>Pasiūlau, kas tinka būtent tau: produktą, veiklą ar kitokį požiūrį.</li>
+          <li>Būnu šalia, kol vyksta pokytis.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Veikla -->
+  <section class="work" id="veikla" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="work__head">
+        <h2 id="work-h" class="h2">Veikla, kuri derėtų su tavo gyvenimu, o ne jį griautų</h2>
+        <p>Dauguma moterų pas mane ateina dėl sveikatos, o kitos dėl verslo ir papildomų pajamų. Jei esi mama ir nori turėti savo papildomų pinigų vaikų pomėgiams, kelionėms ar tiesiog leisti sau kažką daugiau, štai kaip iš tikrųjų atrodo šis verslo modelis. Su laiku jis gali padėti tau susikurti pasyvių pajamų šaltinį.</p>
+      </div>
+      <ol class="path">
+        <li><h3>Pradedi nuo savęs</h3><p>Pirma produktus išbandai pati ir dalijiesi tuo, ką pajutai.</p></li>
+        <li><h3>Pasakoji, ne siūlai</h3><p>Pradėti gali ne nuo siūlymo, o nuo pasakojimo, kas padėjo tau. Kam tai atlieps, tam pasidalinsi detaliau. Tu nieko neįtikinėji, tiesiog atsirenki, kam tai aktualu, o kam ne.</p></li>
+        <li><h3>Randi du žmones</h3><p>Visa veikla remiasi paprastu veiksmu: rasti du žmones ir išmokyti juos padaryti tą patį.</p></li>
+        <li><h3>Einu kartu su tavimi</h3><p>Lyderis ne tik parodo kryptį, bet ir eina kartu. Parodysiu, nuo ko pradėti ir kaip nepasimesti informacijoje.</p></li>
+      </ol>
+      <div class="work__low">
+        <div class="packs">
+          <h3 class="work__h3">Trys būdai pradėti</h3>
+          <dl>
+            <div><dt>Lyderio paketas</dt><dd>3 produktai. Skirtas išbandyti.</dd></div>
+            <div><dt>Builder paketas</dt><dd>12 produktų. Rimtesniam įsitraukimui.</dd></div>
+            <div><dt>Pionieriaus paketas</dt><dd>26 produktai. Verslui, statusas lieka visam laikui.</dd></div>
+          </dl>
+          <p class="small">Gali pradėti nuo mažiausio ir pereiti vėliau, sumokėjusi skirtumą.</p>
+        </div>
+        <div class="honest">
+          <h3 class="work__h3">Ką sakau atvirai</h3>
+          <p>Lengvų pinigų nežadu: dirbti reikės. Bet kai įdedi darbo, uždarbis nuolat džiugins. Privalomų mėnesio pirkimų nėra.</p>
+          <p>O jei veikla sudomins vėliau, visada galėsi startuoti. Pradžioje gali tiesiog vartoti produktus ir jais nesidalinti, nors tai beveik neįmanoma :) Visada parodau, nuo ko ir kaip galima pradėti.</p>
+          <a class="btn btn--gold" href="https://m.me/neringa.sabaliauskaite" target="_blank" rel="noopener">SUDOMINO VEIKLA</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Dažni klausimai -->
+  <section class="faq" id="klausimai" aria-labelledby="faq-h">
+    <div class="wrap faq__in">
+      <h2 id="faq-h" class="h2">Ko manęs dažniausiai klausia</h2>
+      <div class="faq__list">
+        <details><summary>Ar čia ne dar viena afera?</summary><p>Suprantu, kodėl to klausi. Taip, dirbu tinklinėje rinkodaroje ir to neslepiu. Tai reiškia tik tiek, kad produktus perki ne parduotuvėje, o iš žmogaus, kuris tau atsako į žinutę ir padeda išsirinkti. Su Yes Global esu nuo 2024 metų, o kompanija veikia daugiau nei 50 šalių.</p></details>
+        <details><summary>Ar reikia tapti nare?</summary><p>Ne. Gali nusipirkti vieną dėžutę, išbandyti, ir tiek. Niekas tavęs neįpareigos ir kas savaitę nerašys. O jei patiks ir norėsi pirkti dažniau, užsiregistruoti apsimoka, nes tada kaina mažesnė.</p></details>
+        <details><summary>Kiek kainuoja?</summary><p>Dauguma produktų kainuoja nuo 30 iki 42 €. Kaina priklauso nuo to, kaip perki: be registracijos brangiau, užsiregistravus pigiau, o perkant pakartotinai pigiausia. Parašyk, kuris produktas tave domina, ir pasakysiu tikslią sumą.</p></details>
+        <details><summary>Kurį produktą man rinktis?</summary><p>Neskubėk rinktis iš sąrašo. Pirma atlik testą viršuje, jis užtrunka porą minučių. Tada parašyk man, kas išėjo, ir kartu pažiūrėsime į tavo dieną: miegą, maistą, jėgas. Kartais užtenka pakeisti kelis įpročius, o produktas tik padeda.</p></details>
+        <details><summary>Po kiek laiko pajusiu skirtumą?</summary><p>Atvirai: stebuklo per savaitę nežadu. Kiekvienas organizmas kitoks. Siūlau vartoti bent mėnesį ir pasižymėti, kaip miegi ir kiek turi jėgų. Tada pati pamatysi, ar kas keičiasi, ir galėsi man pasakyti tiesiai.</p></details>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- 7. Kontaktai -->
+  <section class="contact" id="kontaktai" aria-labelledby="contact-h">
+    <div class="wrap contact__in">
+      <h2 id="contact-h" class="h2">Pradėkime pokalbį</h2>
+      <p class="contact__lead">Parašyk, kas tau dabar aktualiausia: sveikata, energija ar veikla. Pokalbis nieko neįpareigoja.</p>
+      <ul class="ways">
+        <li><a href="https://m.me/neringa.sabaliauskaite" target="_blank" rel="noopener"><span class="ways__k">Messenger</span><span class="ways__v">Parašyti žinutę</span></a></li>
+        <li><a href="mailto:neringa.gas@gmail.com"><span class="ways__k">El. paštas</span><span class="ways__v ways__v--mail">neringa.gas@gmail.com</span></a></li>
+        <li><a href="https://www.facebook.com/groups/206870838919096/" target="_blank" rel="noopener"><span class="ways__k">Facebook grupė</span><span class="ways__v">Išlik jaunas ir sveikas</span></a></li>
+        <li><a href="tel:+37060446564"><span class="ways__k">Telefonas</span><span class="ways__v ways__v--mail">+370 604 46564</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <p>© 2026 Neringa Gasevičienė, nepriklausoma Yes Global partnerė.</p>
+    <p>Produktai yra maisto papildai ir nepakeičia subalansuotos mitybos. Kompanija: <a href="https://yesglobal.net/lt/" target="_blank" rel="noopener">yesglobal.net</a>. Nuotraukos: Unsplash ir asmeninis archyvas.</p>
+  </div>
+</footer>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/svetaine.js"></script>
+</body>
+</html>
