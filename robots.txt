@@ -1,4 +1,14 @@
+# Paieskos sistemos ir AI robotai: skaityti leidziama
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+Allow: /
+
+# Visi kiti
 User-agent: *
 Allow: /
 
-Sitemap: https://neringagas.github.io/islik-jaunas-ir-sveikas/sitemap.xml
+Sitemap: https://islik-jaunas.vercel.app/sitemap.xml
